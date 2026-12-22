@@ -1,0 +1,21 @@
+# Bỏ qua thư mục tải dataset và checkpoints
+data/
+*.pth
+*.pt
+*.pkl
+model_meta.json
+.ipynb_checkpoints/
+__pycache__/
+
+# File dữ liệu, video và file nén không đưa lên repo
+*.csv
+*.xlsx
+*.tar.gz
+*.zip
+*.mp4
+*.avi
+
+# Cấu hình máy cá nhân
+.env
+.log/
+.vscode/
